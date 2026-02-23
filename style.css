@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+    --bg: #1e1e1e;          /* Main background (soft dark gray) */
+    --card: #252526;        /* Card background */
+    --border: #333333;      /* Subtle borders */
+    --text: #e5e5e5;        /* Primary text */
+    --muted: #a1a1aa;       /* Secondary text */
+    --hover: #2d2d30;       /* Hover row background */
+    --accent: #6b7280;      /* Soft neutral accent */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'JetBrains Mono', monospace;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 14px;
+}
+
+/* Header */
+header {
+    padding: 18px 24px;
+    font-size: 16px;
+    font-weight: 500;
+    border-bottom: 1px solid var(--border);
+    background: #202020;
+}
+
+/* Layout */
+.container {
+    width: 95%;
+    max-width: 1100px;
+    margin: 40px auto;
+}
+
+/* Card */
+.card {
+    background: var(--card);
+    padding: 22px;
+    margin-bottom: 24px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+/* Inputs */
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 8px;
+    margin-bottom: 16px;
+    background: #1c1c1c;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    font-family: 'JetBrains Mono', monospace;
+    transition: 0.2s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #555;
+}
+
+/* Buttons */
+button {
+    padding: 8px 14px;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+    border-radius: 6px;
+    cursor: pointer;
+    font-family: 'JetBrains Mono', monospace;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    background: var(--hover);
+    border-color: #444;
+}
+
+/* Links */
+a {
+    color: var(--muted);
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+}
+
+th {
+    font-weight: 500;
+    color: var(--muted);
+    font-size: 13px;
+    letter-spacing: 0.5px;
+}
+
+tr:hover {
+    background: var(--hover);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #3a3a3a;
+    border-radius: 4px;
+}
